@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /press-kit/
 
 Sitemap: https://www.cortadomic.com/sitemap-index.xml

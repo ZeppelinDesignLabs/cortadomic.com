@@ -16,6 +16,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      filter: (page) => !page.includes('/press-kit/'),
       serialize: serializeSitemapItem,
     }),
   ],
